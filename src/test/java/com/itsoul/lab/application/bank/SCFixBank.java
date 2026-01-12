@@ -7,7 +7,7 @@ import com.infoworks.objects.Message;
 import com.infoworks.objects.Response;
 import com.infoworks.connect.JDBCDriverClass;
 import com.infoworks.utils.eventq.EventQueue;
-import com.itsoul.lab.generalledger.entities.Money;
+import com.infoworks.generalledger.entities.Money;
 
 import java.math.BigDecimal;
 import java.math.RoundingMode;

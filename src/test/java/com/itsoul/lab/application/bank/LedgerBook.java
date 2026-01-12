@@ -8,11 +8,11 @@ import com.infoworks.sql.query.SQLQuery;
 import com.infoworks.sql.query.models.Operator;
 import com.infoworks.sql.query.models.Predicate;
 import com.infoworks.sql.query.models.Where;
-import com.itsoul.lab.generalledger.entities.*;
-import com.itsoul.lab.generalledger.util.AESCipher;
-import com.itsoul.lab.ledgerbook.accounting.head.ChartOfAccounts;
-import com.itsoul.lab.ledgerbook.accounting.head.Ledger;
-import com.itsoul.lab.ledgerbook.connector.SourceConnector;
+import com.infoworks.generalledger.entities.*;
+import com.infoworks.generalledger.util.AESCipher;
+import com.infoworks.ledgerbook.accounting.head.ChartOfAccounts;
+import com.infoworks.ledgerbook.accounting.head.Ledger;
+import com.infoworks.ledgerbook.connector.SourceConnector;
 
 import java.sql.ResultSet;
 import java.sql.SQLException;

@@ -3,8 +3,8 @@ package com.itsoul.lab.application.bank;
 import com.infoworks.connect.JDBCDriverClass;
 import com.infoworks.connect.JDBConnection;
 import com.infoworks.script.SQLScriptExecutor;
-import com.itsoul.lab.ledgerbook.connector.SQLConnector;
-import com.itsoul.lab.ledgerbook.connector.SourceConnector;
+import com.infoworks.ledgerbook.connector.SQLConnector;
+import com.infoworks.ledgerbook.connector.SourceConnector;
 
 import java.io.File;
 import java.sql.Connection;

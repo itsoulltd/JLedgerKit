@@ -1,8 +1,8 @@
 package com.itsoul.lab.application.bank;
 
 import com.infoworks.connect.JDBCDriverClass;
-import com.itsoul.lab.generalledger.entities.Money;
-import com.itsoul.lab.ledgerbook.connector.SourceConnector;
+import com.infoworks.generalledger.entities.Money;
+import com.infoworks.ledgerbook.connector.SourceConnector;
 
 import java.math.BigDecimal;
 import java.math.RoundingMode;
