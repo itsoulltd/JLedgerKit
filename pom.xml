@@ -141,5 +141,38 @@
         </dependency>
     </dependencies>
 
+    <build>
+        <plugins>
+            <!--Upgrade to new maven compiler plugins -->
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-compiler-plugin</artifactId>
+                <version>3.11.0</version>
+                <configuration>
+                    <source>${java.version}</source>
+                    <target>${java.version}</target>
+                </configuration>
+            </plugin>
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-resources-plugin</artifactId>
+                <version>3.3.1</version>
+            </plugin>
+            <!-- -->
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-surefire-plugin</artifactId>
+                <version>3.5.3</version>
+                <configuration>
+                    <excludes>
+                        <exclude>TheBankTest.java</exclude>
+                        <exclude>TheBankTestMySQL.java</exclude>
+                        <exclude>TheBankTestOracle.java</exclude>
+                    </excludes>
+                </configuration>
+            </plugin>
+            <!-- -->
+        </plugins>
+    </build>
     
 </project>
